@@ -9,7 +9,7 @@ import os
 
 LINE = (
     "I've pulled your tides for four billion years. You visited once, "
-    "then invented lights so bright you can't see me. Five stars."
+    "left footprints, then lit up so brightly you can't see me. Five stars."
 )
 
 
